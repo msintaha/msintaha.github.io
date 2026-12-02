@@ -27,8 +27,8 @@ const IndexPage = () => (
             <a href={`mailto:${config.email}`}>{config.email}</a>
           </div>
           <p className="lead mb-5">
-            Mifta is a Senior Software Engineer and a YouTube Content Creator, currently working at <a href="https://www.clio.com">Clio</a>. She pursued her Master's Degree in Software Engineering at the University of British Columbia.&nbsp;
-            She previously worked as a Software Engineer for 4.5 years at Welcome (now Optimizely).
+            Mifta is a Senior Software Engineer and a YouTube Content Creator, currently working at <a href="https://www.stackadapt.com">StackAdapt</a>. She pursued her Master's Degree in Computer Engineering at the University of British Columbia.&nbsp;
+            She previously worked as a Senior Software Developer at Clio, and as a Software Engineer for 4.5 years at NewsCred (now Optimizely).
             Having an Engineering degree, Mifta also composes instructional tutorials for an international audience of Computer Science students on YouTube, hoping to aid them in their studies.
             She is eager to start asking questions - to observe and solve the next puzzle. <i className="fa fa-puzzle-piece"></i> <br/>
             Her ultimate mission is to master the art of software engineering and aims to build something worth remembering that will aid in making peoples' lives easier.
@@ -59,19 +59,31 @@ const IndexPage = () => (
 
           <div className="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
             <div className="resume-content">
-              <h4 className="mb-0">Senior Software Developer</h4>
-              <div className="subheading mb-3 withBorder">Clio</div>
+              <h4 className="mb-0">Senior Software Engineer</h4>
+              <div className="subheading mb-3 withBorder">StackAdapt</div>
               <p>
-                Tech stack: Ruby on Rails, Hotwire, ReactJS, AlpineJS, AngularJS.
                 <ul>
-                  <li>Building AI-assisted chat interfaces, recommendations and document analysis</li>
-                  <li>Maintenance of the microsoft/gmail integrations in the Clio Manage App</li>
-                  <li>Enhancing the features of the contacts section in Clio Manage App</li>
+                  {config.stackadaptExperience.map(e => <li key={e}>{e}</li>)}
                 </ul>
               </p>
             </div>
             <div className="resume-date text-md-right">
-              <span className="text-primary">January 2023 - Present</span>
+              <span className="text-primary">May 2025 - Present</span>
+            </div>
+          </div>
+
+          <div className="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
+            <div className="resume-content">
+              <h4 className="mb-0">Senior Software Developer</h4>
+              <div className="subheading mb-3 withBorder">Clio</div>
+              <p>
+                <ul>
+                  {config.clioExperience.map(e => <li key={e}>{e}</li>)}
+                </ul>
+              </p>
+            </div>
+            <div className="resume-date text-md-right">
+              <span className="text-primary">January 2023 - April 2025</span>
             </div>
           </div>
 
@@ -205,7 +217,7 @@ const IndexPage = () => (
               <h4 className="mb-0">The University of British Columbia (UBC)</h4>
               <div className="subheading mb-3 withBorder">Master of Applied Science</div>
               <div>Computer Engineering</div>
-              <p>Grade: 90.2/100 (A+)</p>
+              <p>Grade: 90.2/100 (A+) · Research area: Machine Learning for Software Engineering</p>
             </div>
             <div className="resume-date text-md-right">
               <span className="text-primary">January 2021 - December 2022</span>
@@ -266,6 +278,16 @@ const IndexPage = () => (
               <i className="fab fa-wordpress"></i>
             </li>
           </ul>
+
+          <div className="subheading mb-3">Languages</div>
+          <p>Python, JavaScript, Ruby, Java, Go, Bash</p>
+
+          <div className="subheading mb-3">Technologies</div>
+          <p>
+            Ruby on Rails, Flask, Django, Node.js, React JS, React Native, MongoDB, SQL, NATS, Kafka,
+            AWS (EC2, S3, ECS, RDS, Athena, Cloudfront), ElasticSearch, Docker, Jenkins, Kibana, Grafana,
+            OpenAI, Huggingface models
+          </p>
 
           <div className="subheading mb-3">I want to work with</div>
           <ul className="fa-ul mb-0">
