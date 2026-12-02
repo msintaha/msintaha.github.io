@@ -380,6 +380,20 @@ const IndexPage = () => (
             </li>
             <li>
               <i className="fa-li fa fa-book text-success"></i>
+              <a href="https://doi.org/10.1109/ICSE48619.2023.00205"><strong>Retrieval-Based Prompt Selection for Code-Related Few-Shot Learning</strong></a> - ICSE, 2023<br />
+              <em>
+                N. Nashid, M. Sintaha and A. Mesbah, "Retrieval-Based Prompt Selection for Code-Related Few-Shot Learning," 2023 IEEE/ACM 45th International Conference on Software Engineering (ICSE), Melbourne, Australia, 2023, pp. 2450-2462. https://doi.org/10.1109/ICSE48619.2023.00205
+              </em>
+            </li>
+            <li>
+              <i className="fa-li fa fa-book text-success"></i>
+              <a href="https://doi.org/10.1109/ICST57152.2023.00018"><strong>Embedding Context as Code Dependencies for Neural Program Repair</strong></a> - ICST, 2023<br />
+              <em>
+                N. Nashid, M. Sintaha and A. Mesbah, "Embedding Context as Code Dependencies for Neural Program Repair," 2023 IEEE Conference on Software Testing, Verification and Validation (ICST), Dublin, Ireland, 2023, pp. 95-106. https://doi.org/10.1109/ICST57152.2023.00018
+              </em>
+            </li>
+            <li>
+              <i className="fa-li fa fa-book text-success"></i>
               <a href="https://ieeexplore.ieee.org/document/8631958"><strong>An Empirical Study and Analysis of the Machine Learning
                 Algorithms Used in Detecting Cyberbullying in Social Media</strong></a> - ICCIT, 2018 <br />
               <em>
