@@ -320,7 +320,7 @@ const IndexPage = () => (
         <div className="w-100">
           <h3 className="mb-5">Interests</h3>
           <p>
-            Apart from being a software engineer, I enjoy traveling, vlogging, coffee and cafe hopping, going to the beach, watching animes and tv shows, reading fantasy novels.
+            Apart from being a software engineer, I enjoy competitive ballroom dancing (dancesport), traveling, going to the beach, watching anime and TV shows, and reading fantasy novels.
             <br /> I also <i className="fa fa-heart"></i> hackathons and creating YouTube tutorials.
           </p>
         </div>
